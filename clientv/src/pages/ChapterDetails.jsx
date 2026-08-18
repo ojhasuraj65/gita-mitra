@@ -78,7 +78,7 @@ function ChapterDetails() {
 
         // Fetch chapter
         const chapterResponse = await fetch(
-          `http://localhost:5000/api/chapters/${chapterNumber}`
+          `https://gita-mitra-backend.onrender.com/api/chapters/${chapterNumber}`
         );
 
         if (!chapterResponse.ok) {
@@ -89,7 +89,7 @@ function ChapterDetails() {
 
         // Fetch shlokas
         const shlokaResponse = await fetch(
-          `http://localhost:5000/api/shlokas/chapter/${chapterNumber}`
+          `https://gita-mitra-backend.onrender.com/api/shlokas/chapter/${chapterNumber}`
         );
 
         if (!shlokaResponse.ok) {

@@ -12,7 +12,7 @@ const Chapters = () => {
       setError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/chapters"
+       "https://gita-mitra-backend.onrender.com/api/chapters"
       );
 
       if (!response.ok) {
